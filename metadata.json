@@ -1,0 +1,8 @@
+{
+  "name": "TITAN GYM",
+  "description": "Plataforma web de gestión operativa, membresías, clases, inventario y punto de venta para TITAN GYM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
